@@ -1,1 +1,1 @@
-# 3x3-shogi-solver-03
+# 3x3-shogi-test-03
